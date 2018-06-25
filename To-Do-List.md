@@ -9,20 +9,22 @@
   * Spotify;
   * Alsacreation;
   * Trumblr;
-  * Jdbuzz/Jdgamer;
   * Hitek;
   * Larousse;
   * Leboncoin;
-* Mettre à jour le logo de 01net;
-* Possibilité d'effectuer une recherche sur plusieurs moteurs de recherche en même temps.
+* Un trieur de moteur (par alphabétique ou catégorie)
+* Une barre de recherche de moteur
 
 # A faire pour la version 1.4
-* Refonte totale en utilisant cette fois-ci le XML pour la liste des moteurs et une base de données MySql (pour les comptes utilisateurs, paramètres)
-* Fonctionnalité : Moteur de recherche personnalisé
+* Fonctionnalité : Moteur de recherche personnalisé (en saisisant l'url du moteur)
 * Fonctionnalité : Fond animé (diaporama personnalisé [image|durée])
 * Option : Possibilité de contrôler l'affichage d'un fond [mosaïque|centré|coin|étiré|remplissage|ajuster]
-* Ajouter au moins douze nouveaux moteurs de recherche
+* Ajouter de nouveaux moteurs de recherche
 * Des tuiles interactives pour l'accès rapide (idée inspirée de Windows 8) (genre une tuile Fb qui affiche le nombre de notifications/messages/demandes etc...)
+* Une NewsFeed : un page qui affiche les actualités 
+* Une SocialFeed : un page qui rassemble les différents réseaux sociaux, leurs posts, leurs messages et leurs notifications
+* Un espace membre pour sauvegarder ses paramètres
+* Les alias pour les moteurs
 
 # A faire si possible
 * Une extension pour navigateur [Chrome|Firefox|Opera|Edge] :
