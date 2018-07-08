@@ -13,7 +13,11 @@
   * Larousse;
   * Leboncoin;
 * Un trieur de moteur (par alphabétique ou catégorie)
-* Une barre de recherche de moteur
+* [OK] Une barre de recherche de moteur
+* [OK] Pouvoir épingler des moteurs
+* [OK] Pouvoir sélectionner plusieurs moteurs
+* [OK] Un Speed Dial
+* [OK] Utiliser une image (normal ou gif) comme fond d'écran
 
 # A faire pour la version 1.4
 * Fonctionnalité : Moteur de recherche personnalisé (en saisisant l'url du moteur)
