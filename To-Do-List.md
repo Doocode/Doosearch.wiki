@@ -1,5 +1,4 @@
 # A faire pour la version 1.3
-* Un trieur de moteur (par alphabétique ou catégorie)
 * [OK] Pouvoir rechercher des moteurs
 * [OK] Pouvoir épingler des moteurs
 * [OK] Pouvoir sélectionner plusieurs moteurs
@@ -12,6 +11,7 @@
 * Fonctionnalité : Moteur de recherche personnalisé (en saisisant l'url du moteur)
 * Fonctionnalité : Fond animé (diaporama personnalisé [image|durée])
 * Option : Possibilité de contrôler l'affichage d'un fond [mosaïque|centré|coin|étiré|remplissage|ajuster]
+* Un trieur de moteur (par alphabétique ou catégorie)
 * Ajouter de nouveaux moteurs de recherche
 * Catégoriser les moteurs de recherche
 * Des tuiles interactives pour l'accès rapide (idée inspirée de Windows 8) (genre une tuile Fb qui affiche le nombre de notifications/messages/demandes etc...)
