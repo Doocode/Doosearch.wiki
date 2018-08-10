@@ -1,4 +1,4 @@
-# Hey developpers !
+# Hey developers !
 
 ## Wanted
 To setup Doosearch, you will need : 
