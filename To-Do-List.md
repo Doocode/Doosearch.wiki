@@ -1,4 +1,4 @@
-# A faire pour la version 1.3
+# Version 1.3
 * [OK] Pouvoir rechercher des moteurs
 * [OK] Pouvoir épingler des moteurs
 * [OK] Pouvoir sélectionner plusieurs moteurs
@@ -6,10 +6,11 @@
 * [OK] Utiliser une image (normal ou gif) comme fond d'écran
 * [OK] Ajouter des nouveaux moteurs
 * [OK] Menu contextuel sur les moteurs
+* [OK] Interface sombre
+* [OK] Traduction de l'interface (en anglais)
 
 # A faire pour la version 1.4
 * Fonctionnalité : Moteur de recherche personnalisé (en saisisant l'url du moteur)
-* Fonctionnalité : Fond animé (diaporama personnalisé [image|durée])
 * Option : Possibilité de contrôler l'affichage d'un fond [mosaïque|centré|coin|étiré|remplissage|ajuster]
 * Un trieur de moteur (par alphabétique ou catégorie)
 * Ajouter de nouveaux moteurs de recherche
@@ -25,5 +26,5 @@
   * Utiliser OpenSearch pour lister les moteurs disponibles
   * Proposer la recherche dans l'historique/favoris du navigateur
   * Proposer un affichage dynamique des sites les plus utilisé (page nouvel onglet)
-  * Synchroniser avec le compte de l'utilisateur si la v1.4 est en ligne
-* Une application smartphone (déjà commencé sur Android)
+  * Synchroniser avec la version web
+* Une application smartphone
